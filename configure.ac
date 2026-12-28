@@ -4,6 +4,7 @@ dnl Automake configuration
 AC_INIT([gtkmathview],[0.8.1])
 AM_INIT_AUTOMAKE([no-dist-gzip dist-bzip2 dist-xz])
 AC_CONFIG_SRCDIR([src/common/Clock.hh])
+AM_SILENT_RULES([yes])
 
 MATHVIEW_MAJOR_VERSION=0
 MATHVIEW_MINOR_VERSION=8

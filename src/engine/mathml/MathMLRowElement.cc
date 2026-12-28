@@ -159,10 +159,15 @@ MathMLRowElement::getCoreOperator()
 
   for (std::vector< SmartPtr<MathMLElement> >::const_iterator elem = content.begin();
        elem != content.end();
-       elem++)
-    if ((*elem) && !(*elem)->IsSpaceLike())
-      if (!candidate) candidate = *elem;
-      else return 0;
+       elem++) {
+    if ((*elem) && !(*elem)->IsSpaceLike()) {
+      if (!candidate) {
+	candidate = *elem;
+      } else {
+	return 0;
+      }
+    }
+  }
 
   return candidate ? candidate->getCoreOperator() : 0;
 }

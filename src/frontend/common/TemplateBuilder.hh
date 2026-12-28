@@ -236,12 +236,12 @@ protected:
     if (iter.more())
       if (typename Model::Element e = iter.element())
 	if (Model::getNodeName(Model::asNode(e)) != "annotation"
-	    && Model::getNodeName(Model::asNode(e)) != "annotation-xml")
+	    && Model::getNodeName(Model::asNode(e)) != "annotation-xml") {
 	  if (SmartPtr<MathMLElement> elem = getMathMLElementNoCreate(iter.element()))
 	    return elem;
 	  else
 	    iter.next();
-
+	}
     while (typename Model::Element e = iter.element())
       {
 	if (Model::getNodeName(Model::asNode(e)) == "annotation-xml")

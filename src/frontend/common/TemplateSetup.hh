@@ -119,7 +119,7 @@ struct TemplateSetup
   {
     logger.out(LOG_DEBUG, "loading %s from `%s'...", description.c_str(), path.c_str());
     if (typename Model::Document doc = Model::document(logger, path, subst))
-      if (typename Model::Element root = Model::getDocumentElement(doc))
+      if (typename Model::Element root = Model::getDocumentElement(doc)) {
 	if (Model::getNodeName(Model::asNode(root)) == rootTag)
 	  {
 	    parse(logger, obj, root);
@@ -127,6 +127,7 @@ struct TemplateSetup
 	  }
 	else 
 	  logger.out(LOG_WARNING, "configuration file `%s': could not find root element", path.c_str());
+      }
     return false;
   }
 };

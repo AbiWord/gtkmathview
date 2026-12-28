@@ -404,7 +404,7 @@ AC_SUBST(T1_LIBS)
 AC_SUBST(T1_LIBS_X)
 
 CFLAGS="$CFLAGS -W -Wall"
-CXXFLAGS="$CXXFLAGS -W -Wall"
+CXXFLAGS="$CXXFLAGS -W -Wall -std=gnu++03"
 
 if test $enable_debug = yes; then
 	CFLAGS="$CFLAGS -O0"

@@ -701,9 +701,10 @@ SMS::fun_depart(const HandlerArgs& args) const
   if (args.size() != 2)
     return 0;
   SmartPtr<Location> loc1, loc2;
-  if (asLocation(args[0], loc1) && asLocation(args[1], loc2))
-  // delete "return 0" and insert here the code
-    return 0;
+  if (asLocation(args[0], loc1) && asLocation(args[1], loc2)) {
+    // insert here the code
+  }
+  return 0;
 }
 
 SmartPtr<Value>

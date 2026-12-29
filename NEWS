@@ -1,7 +1,21 @@
+December 2026 - 0.8.2
+
+- Enable silent rules by default
+- Force C++03
+  https://github.com/AbiWord/gtkmathview/issues/7
+- Fix dangling elses (C++ warning)
+- Fix missing return to non-void
+  https://github.com/AbiWord/gtkmathview/issues/3
+- libxml2 fronted: Include libxml/parser.h as needed
+  https://github.com/AbiWord/gtkmathview/issues/5
+- svg: Fix literal
+  https://github.com/AbiWord/gtkmathview/issues/4
+
+
 23 September 2022 - 0.8.1
 
-        Added misc patches to build on more modern Linux/gcc.
-        Modernize autoconf.
+- Added misc patches to build on more modern Linux/gcc.
+- Modernize autoconf.
 
 ============= OLD NEWS FILE ===============
 

@@ -24,6 +24,8 @@
 
 #include <iostream>
 
+#include <libxml/parser.h>
+
 xmlDoc*
 libxml2_Model::document(const AbstractLogger& logger, const String& path, bool)
 {

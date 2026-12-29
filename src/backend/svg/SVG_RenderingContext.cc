@@ -64,7 +64,7 @@ void
 SVG_RenderingContext::documentStart(const BoundingBox& bbox)
 {
   beginDocument(bbox);
-  metadata("Created by "PACKAGE" version "VERSION);
+  metadata("Created by " PACKAGE " version " VERSION);
 }
 
 void
